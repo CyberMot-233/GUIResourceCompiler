@@ -1,0 +1,7 @@
+# Local backups and build outputs
+*.bak*
+.backups/
+.build/
+.vs/
+[Bb]in/
+[Oo]bj/

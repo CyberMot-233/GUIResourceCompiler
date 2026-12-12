@@ -1,0 +1,32 @@
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>CS2MapCompiler.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <CodePage>65001</CodePage>
+    <LangVersion>7.3</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Compile Include="Regressions.cs" />
+    <Compile Include="LogRegressions.cs" />
+    <Compile Include="EngineRunRegressions.cs" />
+    <Compile Include="SteamAudioRegressions.cs" />
+    <Compile Include="AudioDialogRegressions.cs" />
+    <Compile Include="StudioDialogRegressions.cs" />
+    <Compile Include="HammerRegressions.cs" />
+    <Compile Include="V23Regressions.cs" />
+    <ProjectReference Include="..\CS2MapCompiler\CS2MapCompiler.csproj">
+      <Project>{DF822162-E853-4F69-B3F3-E36A15D77879}</Project>
+      <Name>CS2MapCompiler</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
